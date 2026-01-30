@@ -1,0 +1,341 @@
+// Mock data untuk Ramakarsa Trans
+
+export const vehicles = [
+  {
+    id: 1,
+    name: "Toyota Avanza",
+    type: "mobil",
+    category: "MPV",
+    image:
+      "https://static.wixstatic.com/media/304dbc_6028ac56546f4817b3fde0187bb73fa0~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
+    pricePerDay: 350000,
+    pricePerWeek: 2100000,
+    pricePerMonth: 7500000,
+    capacity: "7 orang",
+    transmission: "Manual / Matic",
+    fuel: "Bensin",
+    features: ["AC", "Audio System", "Power Steering", "Airbag"],
+    description:
+      "MPV favorit untuk keluarga, nyaman dan efisien untuk perjalanan jauh maupun dalam kota.",
+  },
+  {
+    id: 2,
+    name: "Toyota Raize",
+    type: "mobil",
+    category: "SUV Compact",
+    image:
+      "https://astridotoyotabekasi.id/wp-content/uploads/2022/01/raize-white-black.png",
+    pricePerDay: 400000,
+    pricePerWeek: 2400000,
+    pricePerMonth: 8500000,
+    capacity: "5 orang",
+    transmission: "Matic",
+    fuel: "Bensin",
+    features: ["AC", "Touchscreen Audio", "Reverse Camera", "Airbag"],
+    description:
+      "SUV compact modern dengan fitur lengkap, cocok untuk perjalanan wisata dan perkotaan.",
+  },
+  {
+    id: 3,
+    name: "Toyota Innova Reborn",
+    type: "mobil",
+    category: "MPV Premium",
+    image:
+      "https://permatatransindo.com/wp-content/uploads/2024/09/Rental-Mobil-Kijang-Innova-Reborn-Permata-Transindo.png",
+    pricePerDay: 500000,
+    pricePerWeek: 3000000,
+    pricePerMonth: 10500000,
+    capacity: "7-8 orang",
+    transmission: "Manual / Matic",
+    fuel: "Diesel",
+    features: [
+      "AC Double Blower",
+      "Leather Seat",
+      "Audio Premium",
+      "Cruise Control",
+    ],
+    description:
+      "MPV premium terbaik untuk perjalanan jarak jauh, kenyamanan maksimal untuk rombongan.",
+  },
+  {
+    id: 4,
+    name: "Honda Beat",
+    type: "motor",
+    category: "Matic",
+    image:
+      "https://hondadutamotor.com/wp-content/uploads/2021/12/deluxe-black-2-14072021-053442.png",
+    pricePerDay: 75000,
+    pricePerWeek: 450000,
+    pricePerMonth: 1500000,
+    capacity: "2 orang",
+    transmission: "Matic",
+    fuel: "Bensin",
+    features: ["Bagasi Luas", "Irit BBM", "Helm 2 unit"],
+    description:
+      "Motor matic paling irit dan nyaman untuk berkeliling Banyuwangi.",
+  },
+  {
+    id: 5,
+    name: "Yamaha NMAX",
+    type: "motor",
+    category: "Matic Premium",
+    image:
+      "https://www.yamaha-banjarnegara.com/wp-content/uploads/2022/03/nmax-hijau.png",
+    pricePerDay: 100000,
+    pricePerWeek: 600000,
+    pricePerMonth: 2000000,
+    capacity: "2 orang",
+    transmission: "Matic",
+    fuel: "Bensin",
+    features: ["ABS", "USB Charger", "Bagasi Luas", "Helm 2 unit"],
+    description: "Skutik premium dengan performa tinggi dan fitur modern.",
+  },
+];
+
+export const openTrips = [
+  {
+    id: 1,
+    name: "Paket Wisata Kawah Ijen Blue Fire",
+    destination: "Kawah Ijen",
+    image: "https://images.unsplash.com/photo-1729736820598-e1161767502f?q=85",
+    duration: "1 Hari (Berangkat Malam)",
+    price: 250000,
+    minPax: 4,
+    maxPax: 12,
+    highlights: [
+      "Blue Fire Phenomenon",
+      "Sunrise di Kawah",
+      "Pemandangan Danau Kawah",
+      "Local Guide",
+    ],
+    itinerary: [
+      "23:00 - Penjemputan di meeting point",
+      "00:30 - Tiba di Paltuding, persiapan pendakian",
+      "01:00 - Mulai pendakian ke kawah (3-4 jam)",
+      "03:00 - Tiba di kawah, melihat Blue Fire",
+      "05:30 - Melihat sunrise",
+      "07:00 - Turun dari kawah",
+      "09:00 - Kembali ke Banyuwangi",
+    ],
+    include: [
+      "Transport PP",
+      "Guide",
+      "Masker Gas",
+      "Air Mineral",
+      "Dokumentasi",
+    ],
+    exclude: ["Makan", "Tiket Masuk (Rp 150.000)", "Porter (Opsional)"],
+  },
+  {
+    id: 2,
+    name: "Pantai Pulau Merah & Teluk Hijau",
+    destination: "Pantai Selatan Banyuwangi",
+    image: "https://images.unsplash.com/photo-1635588728023-ccac6c0bb0b8?q=85",
+    duration: "1 Hari (08:00 - 17:00)",
+    price: 200000,
+    minPax: 4,
+    maxPax: 15,
+    highlights: [
+      "Pantai Pulau Merah",
+      "Surfing Spot",
+      "Teluk Hijau",
+      "Makan Siang Seafood",
+    ],
+    itinerary: [
+      "08:00 - Penjemputan",
+      "09:00 - Tiba di Pantai Pulau Merah",
+      "12:00 - Makan siang seafood",
+      "13:30 - Menuju Teluk Hijau",
+      "14:00 - Trekking & berenang di Teluk Hijau",
+      "16:00 - Kembali ke Banyuwangi",
+      "17:00 - Tour selesai",
+    ],
+    include: [
+      "Transport PP",
+      "Guide",
+      "Makan Siang",
+      "Air Mineral",
+      "Tiket Wisata",
+    ],
+    exclude: ["Sewa Surfboard", "Snorkeling Equipment"],
+  },
+  {
+    id: 3,
+    name: "Tabuhan Island Snorkeling Trip",
+    destination: "Pulau Tabuhan",
+    image: "https://images.unsplash.com/photo-1655724111150-df7d9424cf59?q=85",
+    duration: "1 Hari (07:00 - 16:00)",
+    price: 350000,
+    minPax: 6,
+    maxPax: 20,
+    highlights: [
+      "Private Island",
+      "Snorkeling",
+      "White Sand Beach",
+      "BBQ Lunch",
+    ],
+    itinerary: [
+      "07:00 - Penjemputan",
+      "08:00 - Berangkat dari Pelabuhan",
+      "09:00 - Tiba di Pulau Tabuhan",
+      "09:30 - Snorkeling session 1",
+      "12:00 - BBQ Lunch di pantai",
+      "13:30 - Free time & snorkeling session 2",
+      "15:00 - Kembali ke pelabuhan",
+      "16:00 - Tour selesai",
+    ],
+    include: [
+      "Transport PP",
+      "Kapal",
+      "Guide",
+      "BBQ Lunch",
+      "Snorkeling Equipment",
+      "Life Jacket",
+    ],
+    exclude: ["Underwater Camera", "Tips Guide"],
+  },
+  {
+    id: 4,
+    name: "Baluran National Park Safari",
+    destination: "Taman Nasional Baluran",
+    image: "https://images.unsplash.com/photo-1729736839335-d27be0bef534?q=85",
+    duration: "1 Hari (06:00 - 15:00)",
+    price: 300000,
+    minPax: 4,
+    maxPax: 12,
+    highlights: [
+      "African Savana",
+      "Wildlife Spotting",
+      "Bekol Savana",
+      "Bama Beach",
+    ],
+    itinerary: [
+      "06:00 - Penjemputan",
+      "07:30 - Tiba di Baluran",
+      "08:00 - Safari di Bekol Savana",
+      "10:00 - Wildlife photography",
+      "12:00 - Makan siang",
+      "13:00 - Bama Beach",
+      "14:00 - Kembali ke Banyuwangi",
+      "15:00 - Tour selesai",
+    ],
+    include: [
+      "Transport 4WD",
+      "Guide",
+      "Makan Siang",
+      "Air Mineral",
+      "Tiket Masuk",
+    ],
+    exclude: ["Binocular Rental", "Professional Camera"],
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: "Budi Santoso",
+    location: "Jakarta",
+    rating: 5,
+    text: "Pelayanan sangat memuaskan! Mobil Innova yang saya sewa sangat bersih dan terawat. Driver juga ramah dan profesional. Recommended!",
+    date: "15 Januari 2025",
+    avatar:
+      "https://ui-avatars.com/api/?name=Budi+Santoso&background=D4AF37&color=0B0B0B",
+  },
+  {
+    id: 2,
+    name: "Siti Nurhaliza",
+    location: "Surabaya",
+    rating: 5,
+    text: "Open trip Kawah Ijen sungguh luar biasa! Guide sangat berpengalaman dan membantu. Blue fire-nya spektakuler. Terima kasih Ramakarsa Trans!",
+    date: "8 Januari 2025",
+    avatar:
+      "https://ui-avatars.com/api/?name=Siti+Nurhaliza&background=D4AF37&color=0B0B0B",
+  },
+  {
+    id: 3,
+    name: "Andi Wijaya",
+    location: "Bali",
+    rating: 5,
+    text: "Rental motor NMAX untuk explore Banyuwangi sangat worth it. Motor dalam kondisi prima, proses rental cepat. Pasti balik lagi!",
+    date: "28 Desember 2024",
+    avatar:
+      "https://ui-avatars.com/api/?name=Andi+Wijaya&background=D4AF37&color=0B0B0B",
+  },
+  {
+    id: 4,
+    name: "Dewi Lestari",
+    location: "Malang",
+    rating: 5,
+    text: "Trip Pulau Tabuhan benar-benar paradise! Airnya jernih, snorkeling seru, dan BBQ lunch enak banget. Recommended tour!",
+    date: "20 Desember 2024",
+    avatar:
+      "https://ui-avatars.com/api/?name=Dewi+Lestari&background=D4AF37&color=0B0B0B",
+  },
+  {
+    id: 5,
+    name: "Rizki Firmansyah",
+    location: "Bandung",
+    rating: 5,
+    text: "Sewa Avanza untuk liburan keluarga. Mobilnya nyaman, harga terjangkau. Ramakarsa Trans memang pilihan terbaik di Banyuwangi!",
+    date: "12 Desember 2024",
+    avatar:
+      "https://ui-avatars.com/api/?name=Rizki+Firmansyah&background=D4AF37&color=0B0B0B",
+  },
+];
+
+export const whatsappNumber = "6282234296557"; // Placeholder, akan diganti
+
+export const companyInfo = {
+  name: "Ramakarsa Trans",
+  tagline: "Rental Kendaraan & Open Trip Terpercaya di Banyuwangi",
+  description:
+    "Ramakarsa Trans adalah penyedia layanan rental mobil, motor, dan paket wisata open trip terbaik di Banyuwangi. Dengan armada terawat dan guide berpengalaman, kami siap menemani perjalanan wisata Anda.",
+  location: "Banyuwangi, Jawa Timur",
+  address:
+    "Jl. Raya Banyuwangi, Kec. Banyuwangi, Kabupaten Banyuwangi, Jawa Timur",
+  coordinates: {
+    lat: -8.2191634,
+    lng: 114.3691543,
+  },
+  email: "info@ramakarsatrans.com",
+  operationalHours: "24/7 (Booking & Customer Service)",
+  services: [
+    "Rental Mobil Harian, Mingguan & Bulanan",
+    "Rental Motor",
+    "Paket Open Trip Wisata",
+    "Driver & Guide Profesional",
+    "Custom Tour Package",
+  ],
+  whyChooseUs: [
+    {
+      title: "Harga Transparan",
+      description: "Tidak ada biaya tersembunyi, harga jelas dan kompetitif",
+      icon: "DollarSign",
+    },
+    {
+      title: "Armada Terawat",
+      description: "Semua kendaraan dalam kondisi prima dan terawat berkala",
+      icon: "ShieldCheck",
+    },
+    {
+      title: "Driver Profesional",
+      description: "Driver berpengalaman, ramah, dan menguasai rute wisata",
+      icon: "UserCheck",
+    },
+    {
+      title: "Booking Mudah",
+      description: "Proses booking cepat via WhatsApp, respon langsung",
+      icon: "MessageCircle",
+    },
+    {
+      title: "Customer Support 24/7",
+      description: "Siap melayani pertanyaan dan pemesanan kapan saja",
+      icon: "Clock",
+    },
+    {
+      title: "Best Price Guarantee",
+      description: "Jaminan harga terbaik untuk kualitas premium",
+      icon: "Award",
+    },
+  ],
+};
